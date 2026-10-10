@@ -10,4 +10,4 @@ while guess != number:
     elif guess > number:
         print("Too high!")
 
-print("You got it! 🎉")
+print("You got it!")
