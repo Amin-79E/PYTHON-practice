@@ -5,7 +5,7 @@ def main():
 
     for c in str:
         if  c not in "aeiouAEIOU":
-            result += c
+            result += c #if not in the string the fill result with it
 
     print(result)
 
