@@ -1,6 +1,6 @@
 def main():
 
-    months = [  # List conatining months
+    months = [
                 "January",
                 "February",
                 "March",
@@ -15,16 +15,16 @@ def main():
                 "December"
     ]
 
-    month = 0  # A variable that stores the index of the month
+    month = 0 
     while True:
         try:
-            # Gets user input, removes quotes and spaces on either side of the string
+
             date = input("Date: ").replace('"', '').strip()
 
-            if date.count(" ") > 0:  # Checks if user input is seperated by a space
-                date = date.title().split(" ")  # Splits user input into a list
-
-                if date[1].count(',') > 0:  # Checks if the day is followed by a comma
+            if date.count(" ") > 0:  
+                date = date.title().split(" ")  
+                
+                if date[1].count(',') > 0: 
                     date[1] = date[1].replace(',', '')
 
                 else:
@@ -39,10 +39,10 @@ def main():
             elif date.count("/") > 0:  # Checks if user_input is seperated by a forward slash
                 date = date.split("/")  # Splits each string on either side of the forward slash in a list
 
-                # Checks if the first-indexed string in the list date is within the range of 1 and 1. Also checks if day is in the range of 1 and 31
+
                 if 1 <= int(date[0]) <= 12 and 1 <= int(date[1]) <= 31:
-                    month = int(date[0])  # Assign the int value of first_indexed string to month
-                    break  # Breaks out of loop
+                    month = int(date[0])  
+                    break
 
         except ValueError:  # Handles value error
             continue  # Reprompts user
