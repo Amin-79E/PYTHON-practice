@@ -28,13 +28,13 @@ def main():
                     date[1] = date[1].replace(',', '')
 
                 else:
-                    continue  # Reprompts user for input if condition is false
+                    continue 
 
-                # Checks if the first-indexed string in the list date is a month in the list. Also checks if the day is within the range of 1 and 31
+
                 if date[0] in months and 1 <= int(date[1]) <= 31:
-                    # Assigns the 1 added to value of the index of the string in the list months to month
+                    
                     month = months.index(date[0]) + 1
-                    break  # Breaks out of loop
+                    break 
 
             elif date.count("/") > 0:  # Checks if user_input is seperated by a forward slash
                 date = date.split("/")  # Splits each string on either side of the forward slash in a list
