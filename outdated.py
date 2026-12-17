@@ -36,8 +36,8 @@ def main():
                     month = months.index(date[0]) + 1
                     break 
 
-            elif date.count("/") > 0:  # Checks if user_input is seperated by a forward slash
-                date = date.split("/")  # Splits each string on either side of the forward slash in a list
+            elif date.count("/") > 0: 
+                date = date.split("/")  
 
 
                 if 1 <= int(date[0]) <= 12 and 1 <= int(date[1]) <= 31:
