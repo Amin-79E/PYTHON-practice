@@ -44,10 +44,10 @@ def main():
                     month = int(date[0])  
                     break
 
-        except ValueError:  # Handles value error
-            continue  # Reprompts user
+        except ValueError: 
+            continue 
 
-    print(f'{date[2]}-{month:02d}-{int(date[1]):02d}')  # Prints the formatted date
+    print(f'{date[2]}-{month:02d}-{int(date[1]):02d}') 
 
 
 main()
