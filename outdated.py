@@ -49,5 +49,4 @@ def main():
 
     print(f'{date[2]}-{month:02d}-{int(date[1]):02d}') 
 
-
 main()
