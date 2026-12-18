@@ -16,6 +16,4 @@ def main():
     for item in list:
         print(list[item], item)
 
-
-
 main()
