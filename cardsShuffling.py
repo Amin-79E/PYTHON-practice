@@ -7,3 +7,6 @@ def main():
 
     for card in cards:
         print(card)
+
+
+main()
