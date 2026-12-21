@@ -1,10 +1,14 @@
-camel = input("camelCase: ")
+def main():
+    camel = input("camelCase: ")
 
-snake = ""
-for c in camel:
-    if c.isupper():
-        snake += "_" + c.lower() # when an uppercase is found, put _ and the letter itself in result
-    else:
-        snake += c
+    snake = ""
+    for c in camel:
+        if c.isupper():
+             snake += "_" + c.lower() # when an uppercase is found, put _ and the letter itself in result
+        else:
+             snake += c
+    
 
-print(snake)
+    print(snake)
+
+main()
