@@ -20,4 +20,4 @@ final_bill = running_total / num_of_friends
 print(f'Bill per person: {final_bill:.2f}')
 
 each_pays = round(final_bill, 2)
-print('Each person pays:' {each_pays:.2f})
+print('Each person pays: {each_pays:.2f}')
