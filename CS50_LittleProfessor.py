@@ -4,11 +4,11 @@ def main():
 
     level = get_level()
     score = 0
-    for _ in range(10):
+    for i in range(10):
         x = generate_integer(level)
         y = generate_integer(level)
 
-        for i in range(3):
+        for _ in range(3):
             
             try:
                 n = int(input(f"{x} + {y} = "))
