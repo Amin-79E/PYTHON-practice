@@ -5,5 +5,4 @@ def main():
 
     print(average)
 
-
 main()
