@@ -41,10 +41,31 @@ def release_version(releases, release_type, base_version=None):
     elif release_type == 'patch':
         new_version = (major, minor, patch + 1)
     else:
-        print(f"{release_type} is not a valid release type") 
-        return releases  
+        print(f'{release_type} is not a valid release type')
+        return releases
+
+    if new_version in releases:
+        print(f'{new_version} has already been released')
+        return releases
+
+    return releases + (new_version,)
 
 
 status, latest_version = check_for_update((2, 1, 0), releases)
 print(f'Status: {status}')
 print(f'Latest version: {latest_version}')
+
+releases = release_version(releases, 'minor')
+status, latest_version = check_for_update((2, 2, 1), releases)
+print(f'Status: {status}')
+print(f'Latest version: {latest_version}')
+
+releases = release_version(releases, 'patch', (1, 9, 2))
+status, latest_version = check_for_update((1, 9, 2), releases)
+print(f'Status: {status}')
+print(f'Latest version: {latest_version}')
+
+releases = release_version(releases, 'patch', (3, 0, 0))
+releases = release_version(releases, 'beta')
+
+releases = release_version(releases, 'minor', (2,2,0))
