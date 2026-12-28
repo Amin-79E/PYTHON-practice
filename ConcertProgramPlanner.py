@@ -19,5 +19,14 @@ def find_piece(piece, program):
 
 half = len(pieces) // 2
 before_intermission = pieces[:half]
-print(f'Before intermission: {before_intermission}')
+after_intermission = pieces[half:]
 
+opening, *middle, closing = pieces
+print(opening)
+print(middle)
+print(closing)
+
+printed_program = pieces
+pieces.append('Humoresque No. 7')
+
+print(printed_program)
