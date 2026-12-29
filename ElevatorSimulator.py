@@ -27,4 +27,6 @@ def run_elevator(requests, start_floor):
     return current_floor, floors_traveled
 
 
-final_floor , floors_traveled = run_elevator([3, 3, 7, 2], 1)
+final_floor, floors_traveled = run_elevator([3, 3, 7, 2], 1)
+print(f"Final floor: {final_floor}")
+print(f"Floors traveled: {floors_traveled}")
