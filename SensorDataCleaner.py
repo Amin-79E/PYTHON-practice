@@ -12,9 +12,14 @@ def analyze_temperatures(readings, average):
         else 'average'
         for difference in differences
     ]
-    report = list(map(lambda temperature, difference_label : f'{temperature} °C ({difference_label})' , tmeperatures, difference_labels))
-    
-    print(report)
+    report = list(map(
+        lambda temperature, difference_label: f'{temperature} °C ({difference_label})',
+        temperatures,
+        difference_labels
+    ))
+    return (average, report)
 
+average, report = analyze_temperatures(readings, average_temperature)
 
-analyze_temperatures(readings, average_temperature)
+print(f"Average temperature: {average} °C")
+print('\n'.join(report))
