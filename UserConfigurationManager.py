@@ -1,5 +1,7 @@
-def add_setting(settings, key_value):
-    key, value = key_value
+test_settings
+
+def add_setting(settings, item):
+    key, value = item
     key = key.lower()
     value = value.lower()
 
