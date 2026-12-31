@@ -22,3 +22,11 @@ def update_setting(settings, item):
     settings[key] = value
     return f"Setting '{key}' updated to '{value}' successfully!"
 
+def delete_setting(settings, key):
+    key = key.lower()
+
+    if key in settings:
+        del settings[key]
+        return f"Setting '{key}' deleted successfully!"
+    
+    return f"Setting not found!"
