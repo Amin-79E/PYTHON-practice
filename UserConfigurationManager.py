@@ -1,4 +1,8 @@
-test_settings
+test_settings = {
+    "theme": "light",
+    "language": "English"
+}
+
 
 def add_setting(settings, item):
     key, value = item
@@ -11,6 +15,7 @@ def add_setting(settings, item):
     settings[key] = value
     return f"Setting '{key}' added with value '{value}' successfully!"
 
+
 def update_setting(settings, item):
     key, value = item
     key = key.lower()
@@ -22,14 +27,16 @@ def update_setting(settings, item):
     settings[key] = value
     return f"Setting '{key}' updated to '{value}' successfully!"
 
+
 def delete_setting(settings, key):
     key = key.lower()
 
     if key in settings:
         del settings[key]
         return f"Setting '{key}' deleted successfully!"
-    
-    return f"Setting not found!"
+
+    return "Setting not found!"
+
 
 def view_settings(settings):
     if not settings:
