@@ -4,7 +4,9 @@ contacts = {
 
 def save_contact(contacts, name, details):
     contact = contacts.get(name, {})
-    
-    print(contact)
+    contact.update(details)
+    contacts[name] = contact
+    return f"Added {name}"
 
 save_contact(contacts, 'James', {'phone': '555-0102', 'email': 'james@example.com', 'group': 'work'})
+print(contacts)
