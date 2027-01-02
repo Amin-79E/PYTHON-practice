@@ -37,11 +37,17 @@ def rename_contact(contacts, old_name, new_name):
     contacts[new_name] = contacts.pop(old_name)
     return f'Renamed {old_name} to {new_name}'
 
+def search_contacts(contacts, query):
+    results = {}
+    for name, details in contacts.items():
+        if query.lower() in name.lower():
+            results[name] = details
+    return results
+
+def 
 print(save_contact(contacts, 'James', {'phone': '555-0102', 'email': 'james@example.com', 'group': 'work'}))
 print(save_contact(contacts, 'Sarah', {'phone': '555-0103', 'group': 'friends'}))
 print(save_contact(contacts, 'David', {'phone': '555-0104', 'group': 'family'}))
 print(save_contact(contacts, 'Lucas', {'phone': '555-0105'}))
 
-print(rename_contact(contacts, 'David', 'Dave'))
-print(rename_contact(contacts, 'Dave' , 'Maria'))
-print(format_contact(contacts, 'Dave'))
+print(search_contacts(contacts, 'AR'))
