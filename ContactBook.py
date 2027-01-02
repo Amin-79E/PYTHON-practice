@@ -27,10 +27,21 @@ def format_contact(contacts, name):
         text += f'\n  {field}: {value}'
     return text
 
+def rename_contact(contacts, old_name, new_name):
+    if old_name not in contacts:
+        return f'{old_name} not found'
+
+    if new_name in contacts:
+        return f'{new_name} is already in your contacts'
+
+    contacts[new_name] = contacts.pop(old_name)
+    return f'Renamed {old_name} to {new_name}'
+
 print(save_contact(contacts, 'James', {'phone': '555-0102', 'email': 'james@example.com', 'group': 'work'}))
 print(save_contact(contacts, 'Sarah', {'phone': '555-0103', 'group': 'friends'}))
 print(save_contact(contacts, 'David', {'phone': '555-0104', 'group': 'family'}))
 print(save_contact(contacts, 'Lucas', {'phone': '555-0105'}))
 
-print(format_contact(contacts, 'Sarah'))
-print(format_contact(contacts, 'Emma'))
+print(rename_contact(contacts, 'David', 'Dave'))
+print(rename_contact(contacts, 'Dave' , 'Maria'))
+print(format_contact(contacts, 'Dave'))
