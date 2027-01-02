@@ -44,10 +44,16 @@ def search_contacts(contacts, query):
             results[name] = details
     return results
 
-def 
+def count_by_group(contacts):
+    counts = {}
+    for details in contacts.values():
+        group = details['group']
+        counts[group] = counts.get(group, 0) +1
+    return counts
+
 print(save_contact(contacts, 'James', {'phone': '555-0102', 'email': 'james@example.com', 'group': 'work'}))
 print(save_contact(contacts, 'Sarah', {'phone': '555-0103', 'group': 'friends'}))
 print(save_contact(contacts, 'David', {'phone': '555-0104', 'group': 'family'}))
 print(save_contact(contacts, 'Lucas', {'phone': '555-0105'}))
 
-print(search_contacts(contacts, 'AR'))
+print(count_by_group(contacts))
