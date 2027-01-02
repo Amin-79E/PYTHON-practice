@@ -3,10 +3,11 @@ contacts = {
 }
 
 def save_contact(contacts, name, details):
-    contact = contacts.get(name, {})
+    contact = contacts.get(name, {'phone': None, 'email': None, 'group': None})
+
     for field in details.keys():
         if field not in contact:
-            return f"Unknown field: {field}"
+            return f'Unknown field: {field}'
 
     action = 'Updated' if name in contacts else 'Added'
     contact.update(details)
